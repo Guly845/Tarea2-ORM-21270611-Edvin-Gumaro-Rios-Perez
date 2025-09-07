@@ -1,0 +1,12 @@
+¿Qué pasa con los libros cuando se elimina un autor?
+R= Cuando elimino un autor en mi modelo, como uso on_delete=models.CASCADE, automáticamente 
+se eliminan todos los libros que estén relacionados con ese autor. Esto pasa porque la opción 
+CASCADE propaga la eliminación hacia los registros dependientes.
+
+¿Qué ventajas tiene usar el ORM en lugar de SQL puro?
+R= En cuanto al uso del ORM de Django, considero que tiene varias ventajas frente a usar SQL puro:
+Abstracción: me permite trabajar directamente con objetos de Python en lugar de escribir consultas SQL manuales.
+Portabilidad: mi código funciona en distintos motores de base de datos sin necesidad de cambiar la lógica de las consultas.
+Seguridad: el ORM ya maneja los parámetros de forma segura y me protege contra inyecciones SQL.
+Productividad: es más rápido y limpio de escribir, además de ofrecerme métodos útiles como autor.libros.all() gracias a related_name.
+Mantenibilidad: el código es más legible y fácil de entender para otros desarrolladores que trabajen con el proyecto.
